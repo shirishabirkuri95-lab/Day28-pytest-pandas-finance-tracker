@@ -1,0 +1,5 @@
+{
+  "record_count": 80000,
+  "input_file": "transactions.csv",
+  "cleaned_file": "cleaned_transactions.csv"
+}
